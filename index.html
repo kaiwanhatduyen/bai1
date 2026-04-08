@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAIWA NHẬT DUYÊN - 第1課</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: 0 auto; padding: 20px; background-color: #f4f7f6; }
+        .header { text-align: center; background: #e63946; color: white; padding: 15px; border-radius: 10px; margin-bottom: 30px; }
+        .lesson-title { font-size: 2em; font-weight: bold; margin-bottom: 10px; }
+        h2 { color: #e63946; border-bottom: 2px solid #e63946; padding-bottom: 5px; margin-top: 40px; }
+        h3 { color: #1d3557; background: #f1faee; padding: 10px; border-left: 5px solid #457b9d; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; background: white; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #457b9d; color: white; }
+        .exercise-section { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        .input-group { margin-bottom: 20px; padding: 10px; border-bottom: 1px dashed #eee; }
+        input[type="text"] { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-size: 16px; margin-bottom: 5px; }
+        button { background: #457b9d; color: white; border: none; padding: 10px 15px; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        button:hover { background: #1d3557; }
+        .result-msg { font-weight: bold; margin-top: 5px; display: block; }
+        .correct { color: #2d6a4f; }
+        .incorrect { color: #d62828; }
+        .answer-box { display: none; margin-top: 10px; padding: 10px; background: #d8f3dc; border-left: 5px solid #2d6a4f; font-weight: bold; }
+        .grammar-box { background: white; padding: 20px; border-radius: 8px; border: 1px solid #ddd; margin-bottom: 15px; }
+        .audio-box { background: #f1faee; padding: 15px; border-radius: 8px; border: 1px solid #a8dadc; }
+        .drive-notif { background: #ffb703; color: #023047; padding: 15px; border-radius: 8px; font-weight: bold; text-align: center; margin: 20px 0; border: 2px solid #fb8500; }
+        .speaker { font-weight: bold; color: #e63946; }
+        .instruction { font-style: italic; color: #555; margin-bottom: 15px; display: block; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="lesson-title">第1課</div>
+    <h1>KAIWA NHẬT DUYÊN</h1>
+</div>
+
+<h2>I. 言葉 (Từ vựng)</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Từ vựng</th>
+            <th>Nghĩa</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>性格が合う</td><td>Hợp tính cách</td></tr>
+        <tr><td>性格が明るい</td><td>Vui vẻ</td></tr>
+        <tr><td>第一印象がいい</td><td>Ấn tượng đầu tốt</td></tr>
+        <tr><td>印象に残る</td><td>Để lại ấn tượng</td></tr>
+        <tr><td>自分に合う</td><td>Phù hợp với mình</td></tr>
+        <tr><td>自分らしくいる</td><td>Sống là chính mình</td></tr>
+        <tr><td>興味を持つ</td><td>Có hứng thú</td></tr>
+        <tr><td>関心を持つ</td><td>Quan tâm</td></tr>
+        <tr><td>苦手意識がある</td><td>Cảm thấy không giỏi</td></tr>
+        <tr><td>自信を持つ</td><td>Có tự tin</td></tr>
+    </tbody>
+</table>
+
+<div class="exercise-section">
+    <h3>Bài tập dịch Việt -> Nhật</h3>
+    <span class="instruction">Hãy nhập câu tiếng Nhật và nhấn "Kiểm tra". (Lưu ý: Nhập chính xác cả dấu câu)</span>
+
+    <div class="input-group">
+        <p>1. Vì hợp tính nên ở cùng rất thoải mái.</p>
+        <input type="text" id="input1" placeholder="Nhập câu trả lời...">
+        <button onclick="checkAnswer(1, 'あの友達とは性格が合うから、一緒にいて楽です。')">Kiểm tra</button>
+        <span id="res1" class="result-msg"></span>
+        <div id="ans1" class="answer-box">Đáp án: あの友達とは性格が合うから、一緒にいて楽です。</div>
+    </div>
+
+    <div class="input-group">
+        <p>2. Mình nghĩ mình khá vui vẻ.</p>
+        <input type="text" id="input2" placeholder="Nhập câu trả lời...">
+        <button onclick="checkAnswer(2, '私は性格が明るいほうだと思います。')">Kiểm tra</button>
+        <span id="res2" class="result-msg"></span>
+        <div id="ans2" class="answer-box">Đáp án: 私は性格が明るいほうだと思います。</div>
+    </div>
+
+    <div class="input-group">
+        <p>3. Lần đầu gặp, mình được nói là có ấn tượng tốt.</p>
+        <input type="text" id="input3" placeholder="Nhập câu trả lời...">
+        <button onclick="checkAnswer(3, '初めて会ったとき、第一印象がいいと言われました。')">Kiểm tra</button>
+        <span id="res3" class="result-msg"></span>
+        <div id="ans3" class="answer-box">Đáp án: 初めて会ったとき、第一印象がいいと言われました。</div>
+    </div>
+
+    <div class="input-group">
+        <p>4. Lời thầy/cô vẫn còn in sâu.</p>
+        <input type="text" id="input4" placeholder="Nhập câu trả lời...">
+        <button onclick="checkAnswer(4, '先生の言葉が今でも印象に残っています。')">Kiểm tra</button>
+        <span id="res4" class="result-msg"></span>
+        <div id="ans4" class="answer-box">Đáp án: 先生の言葉が今でも印象に残っています。</div>
+    </div>
+
+    <div class="input-group">
+        <p>5. Cách học này hợp với mình.</p>
+        <input type="text" id="input5" placeholder="Nhập câu trả lời...">
+        <button onclick="checkAnswer(5, 'この勉強方法は自分に合っていると思います。')">Kiểm tra</button>
+        <span id="res5" class="result-msg"></span>
+        <div id="ans5" class="answer-box">Đáp án: この勉強方法は自分に合っていると思います。</div>
+    </div>
+
+    <div class="input-group">
+        <p>6. Gần đây bắt đầu thích tiếng Nhật.</p>
+        <input type="text" id="input6" placeholder="Nhập câu trả lời...">
+        <button onclick="checkAnswer(6, '最近、日本語に興味を持ち始めました。')">Kiểm tra</button>
+        <span id="res6" class="result-msg"></span>
+        <div id="ans6" class="answer-box">Đáp án: 最近、日本語に興味を持ち始めました。</div>
+    </div>
+
+    <div class="input-group">
+        <p>7. Không tự tin nói trước đám đông.</p>
+        <input type="text" id="input7" placeholder="Nhập câu trả lời...">
+        <button onclick="checkAnswer(7, '人前で話すことに苦手意識があります。')">Kiểm tra</button>
+        <span id="res7" class="result-msg"></span>
+        <div id="ans7" class="answer-box">Đáp án: 人前で話すことに苦手意識があります。</div>
+    </div>
+</div>
+
+<h2>II. ウォーミングアップ （依頼：てもらう・てくれる・てほしい）</h2>
+<div class="grammar-box">
+    <ul>
+        <li>ちょっとお願いしたいことがあるんですが。<br><small>→ Mình có một việc muốn nhờ bạn một chút.</small></li>
+        <li>ちょっと手伝っていただけませんか。<br><small>→ Bạn có thể giúp mình một chút được không ạ?</small></li>
+        <li>これを一緒に運んでほしいんですが。<br><small>→ Mình muốn bạn giúp mang cái này cùng mình được không?</small></li>
+        <li>それのやり方を教えてくれませんか。<br><small>→ Bạn có thể chỉ cho mình cách làm cái đó không?</small></li>
+        <li>もう少し待っていただけませんか。<br><small>→ Bạn có thể đợi thêm một chút được không ạ?</small></li>
+        <li>明日の朝、9時に駅に来てもらえる？<br><small>→ Sáng mai 9 giờ, bạn có thể đến ga được không?</small></li>
+        <li>石川さんに連絡しといてくれる？<br><small>→ Bạn có thể liên lạc giúp mình với anh/chị Ishikawa được không?</small></li>
+        <li>日本文化論のノート、貸してくれない？<br><small>→ Bạn có thể cho mình mượn vở môn Văn hóa Nhật được không?</small></li>
+    </ul>
+</div>
+
+<h2>III. 文法：</h2>
+<div class="grammar-box">
+    <h3>助詞「で」：</h3>
+    <p>① 動作の場所（Địa điểm hành động）<br>例: 教室でお弁当を食べましょう。</p>
+    <p>② 行事の場所（Địa điểm sự kiện）<br>例: あしたこのホールで説明会があります。</p>
+    <p>③ 原因（Nguyên nhân）<br>例: 事故で電車が止まっています。</p>
+    <p>④ 手段・方法（Phương tiện / Cách thức）<br>例: バスで学校へ行きます。</p>
+    <p>⑤ 材料（Nguyên liệu）<br>例: 紙で人形を作ります。</p>
+    <p>⑥ 時間の限度（Thời gian hoàn thành）<br>例: 30分で書き終わりました。</p>
+</div>
+
+<div class="grammar-box">
+    <h3>助詞「 に」</h3>
+    <p>① 存在の場所（Nơi tồn tại）<br>例: 机の上に本があります。</p>
+    <p>② 状態が表れている場所（Nơi trạng thái tồn tại）<br>例: 庭に花が咲いています。</p>
+    <p>③ 到達点（Điểm đến）<br>例: 家に入ります。</p>
+    <p>④ 動作の相手（Đối tượng hành động）<br>例: 子供にピアノを教えます。</p>
+    <p>⑤ 注意（Hướng 1 chiều）<br>例: 先生に相談する</p>
+    <p>⑥ ものの帰着点（Nơi nhận / Đích）<br>例: ノートに名前を書きます。</p>
+    <p>⑦ 目的（Mục đích）<br>例: 買い物に行きます。</p>
+    <p>⑧ 時間（Thời gian）<br>例: 9時に始まります。</p>
+</div>
+
+<div class="grammar-box">
+    <h3>助詞「を」</h3>
+    <p>目的語（tân ngữ trực tiếp）<br>例：ご飯を食べる。</p>
+    <p>通過・移動する場所（nơi đi qua / di chuyển trong không gian）<br>例：公園を歩く。</p>
+    <p>出発点（điểm xuất phát / rời khỏi）<br>例：家を出る。</p>
+</div>
+
+<div class="grammar-box">
+    <h3>助詞「まで・まえに・までに」</h3>
+    <p><b>まで（đến ~ / kéo dài đến）</b><br>👉 Nhấn mạnh hành động tiếp tục đến mốc đó<br>例: 5時まで勉強します。</p>
+    <p><b>までに（trước ~ / hạn chót）</b><br>👉 Nhấn mạnh phải hoàn thành trước thời điểm đó<br>例: 5時までに宿題を終わらせます。</p>
+    <p><b>まえに（trước khi ~）</b><br>👉 Nhấn mạnh làm A rồi mới làm B<br>例: 寝る前に歯を磨きます。</p>
+</div>
+
+<h2>IV. 話そう</h2>
+<div class="drive-notif">⚠️ HỌC SINH NỘP BÀI LÊN GOOGLE DRIVE</div>
+
+<div class="exercise-section">
+    <p class="instruction">あなたはＡです。絵を見て、挨拶のあとを続けてみましょう。相手の様子で何か気づいたことを言うときは、「あ」「あれ？」「お！」「あー！」なども入れて行ってみましょう。</p>
+    
+    <p><b>1. 朝、友人と道や学校で会います。とても暑い日なので、天気について話します。</b></p>
+    <p>Ａ：（ <input type="text" style="width: 200px;"> ）</p>
+    <p>友人：あ、おはよう！</p>
+    <p>Ａ：（ <input type="text" style="width: 200px;"> ）</p>
+    <p>友人：うん。最高気温、40度だって。</p>
+    <p>Ａ：（ <input type="text" style="width: 200px;"> ）</p>
+    
+    <hr>
+    <p><b>2. 太郎君に会ったら、疲れているように見えます。その理由を聞きます。</b></p>
+    <p>A：太郎君！</p>
+    <p>太郎：ん？</p>
+    <p>A：（ <input type="text" style="width: 250px;"> ）</p>
+    <p>太郎：んー、昨日、徹夜したから…</p>
+    <p>A：（ <input type="text" style="width: 250px;"> ）</p>
+
+    <hr>
+    <p><b>3. 山田君に会って、服装や見た目が変わったことに気づきます。それについて話します。</b></p>
+    <p>A：山田君！</p>
+    <p>山田：よお。</p>
+    <p>A：（ <input type="text" style="width: 250px;"> ）</p>
+    <p>山田：うん、似合ってるだろ。</p>
+    <p>A：（ <input type="text" style="width: 250px;"> ）</p>
+</div>
+
+<h2>V. 聞き取り練習</h2>
+<div class="audio-box">
+    <p><b>Audio File:</b></p>
+    <audio controls style="width: 100%;">
+        <source src="audio.mp3" type="audio/mpeg">
+    </audio>
+
+    <div style="margin-top: 20px;">
+        <h3>Transcript & Meaning</h3>
+        <p><span class="speaker">鈴木：</span>あー、はらへった. めし、食いに行こっか. (A, đói bụng quá. Đi ăn cơm không?)</p>
+        <p><span class="speaker">木下：</span>うん. …あれ？ (Ừm. ...Ơ kìa?)</p>
+        <p><span class="speaker">鈴木：</span>ん？ (Hử?)</p>
+        <p><span class="speaker">木下：</span>うわー. やっベー. (Oa. Thôi xong rồi.)</p>
+        <p><span class="speaker">鈴木：</span>どうかした？ (Có chuyện gì vậy?)</p>
+        <p><span class="speaker">木下：</span>うん. 財布、忘れてきたみたい. (Ừm. Hình như tớ quên ví mất rồi.)</p>
+        <p><span class="speaker">鈴木：</span>え？ でも、どうやって大学まで来たの？ (Hả? Nhưng mà cậu đến trường bằng cách nào?)</p>
+        <p><span class="speaker">木下：</span>あー、定期あるから. (À, vì tớ có vé tháng mà.)</p>
+        <p><span class="speaker">鈴木：</span>あっ、そっか. (À, ra vậy.)</p>
+        <p><span class="speaker">木下：</span>悪いけど、お金貸してくれない？ 昼ごはん買うお金ないから. 1000円あれば十分だし. (Ngại quá nhưng cho tớ mượn ít tiền được không? 1000 yên là đủ rồi.)</p>
+        <p><span class="speaker">鈴木：</span>それがさ…、貸してあげたいんだけど、今、持ち合わせがないんだよ. バイト代入るの、来週でさ. ごめん. (Cái đó thì... tớ muốn cho mượn lắm nhưng giờ không có sẵn tiền mặt. Tuần sau mới có lương làm thêm. Xin lỗi nhé.)</p>
+        <p><span class="speaker">木下：</span>そっか. じゃ、いいよ. 誰か他の人に頼んでみるよ. (Vậy à. Thế thôi vậy. Để tớ thử nhờ người khác xem sao.)</p>
+        <p><span class="speaker">鈴木：</span>うん、ほんと. 悪いな. (Ừ, thật sự xin lỗi cậu nhé.)</p>
+    </div>
+</div>
+
+<h2>VI. ロールプレイ</h2>
+<div class="exercise-section">
+    <h3>次の状況で、会話を作ってください。</h3>
+    <p>日本語能力試験を受けようと思っています。先生に練習問題の本や参考書を借りてください。</p>
+    <p>以下の内容を必ず含めてください：</p>
+    <ul>
+        <li>① 自分の状況（状況説明）</li>
+        <li>② 頼む（依頼）</li>
+        <li>③-1 断るパターン</li>
+        <li>③-2 同意パターン</li>
+    </ul>
+    <div class="drive-notif">⚠️ HỌC SINH NỘP BÀI LÊN GOOGLE DRIVE</div>
+</div>
+
+<script>
+    function checkAnswer(id, correctAns) {
+        const userAns = document.getElementById('input' + id).value.trim();
+        const resSpan = document.getElementById('res' + id);
+        const ansBox = document.getElementById('ans' + id);
+
+        if (userAns === correctAns) {
+            resSpan.innerHTML = "✅ Chính xác!";
+            resSpan.className = "result-msg correct";
+        } else {
+            resSpan.innerHTML = "❌ Chưa chính xác, hãy thử lại hoặc xem đáp án.";
+            resSpan.className = "result-msg incorrect";
+        }
+        ansBox.style.display = "block";
+    }
+</script>
+
+</body>
+</html>
